@@ -1,0 +1,164 @@
+.path-planning {
+  padding: 20px;
+  background: transparent;
+  border-bottom: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.path-header h3 {
+  font-size: 11px;
+  font-weight: 600;
+  margin: 0 0 14px 0;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.path-content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.path-type-selector {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 8px;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.path-type-selector label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: #FFFFFF;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.path-type-selector input[type="radio"] {
+  accent-color: #DC2626;
+}
+
+.path-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.path-point {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.path-point h4 {
+  font-size: 10px;
+  font-weight: 600;
+  color: #FECACA;
+  margin: 0 0 10px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.path-point input {
+  width: 70px;
+  padding: 5px 8px;
+  margin-right: 8px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 8px;
+  color: #FFFFFF;
+  font-size: 11px;
+  transition: all 0.15s ease;
+}
+
+.path-point input:focus {
+  outline: none;
+  border-color: #DC2626;
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.path-duration {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 8px;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.path-duration label {
+  font-size: 11px;
+  color: #FFFFFF;
+  font-weight: 500;
+}
+
+.path-duration input {
+  flex: 1;
+  padding: 5px 10px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 8px;
+  color: #FFFFFF;
+  font-size: 12px;
+  transition: all 0.15s ease;
+}
+
+.path-duration input:focus {
+  outline: none;
+  border-color: #DC2626;
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.path-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.path-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 9999px;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.path-btn.generate {
+  background: #DC2626;
+  color: #FFFFFF;
+}
+
+.path-btn.generate:hover {
+  background: #B91C1C;
+  transform: translateY(-1px);
+}
+
+.path-btn.start {
+  background: #51cf66;
+  color: #FFFFFF;
+}
+
+.path-btn.start:hover {
+  background: #61df76;
+  transform: translateY(-1px);
+}
+
+.path-btn.stop {
+  background: #F87171;
+  color: #FFFFFF;
+}
+
+.path-btn.stop:hover {
+  background: #DC2626;
+  transform: translateY(-1px);
+}

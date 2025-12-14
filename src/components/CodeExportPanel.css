@@ -1,0 +1,148 @@
+.code-export-panel {
+  padding: 20px;
+  background: transparent;
+}
+
+.export-header {
+  margin-bottom: 20px;
+}
+
+.export-header h3 {
+  font-size: 11px;
+  font-weight: 600;
+  margin: 0 0 6px 0;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.export-subtitle {
+  font-size: 11px;
+  color: #FECACA;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.export-format-selector,
+.export-platform-selector {
+  margin-bottom: 16px;
+}
+
+.export-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  color: #FECACA;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.format-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+}
+
+.format-btn {
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 8px;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-transform: uppercase;
+}
+
+.format-btn:hover {
+  background: rgba(0, 0, 0, 0.9);
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+.format-btn.active {
+  background: #DC2626;
+  border-color: #DC2626;
+  color: #FFFFFF;
+}
+
+.platform-select {
+  width: 100%;
+  padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 8px;
+  color: #FFFFFF;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.platform-select:focus {
+  outline: none;
+  border-color: #DC2626;
+}
+
+.export-options {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.export-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: #FFFFFF;
+  cursor: pointer;
+}
+
+.export-checkbox input[type="checkbox"] {
+  accent-color: #DC2626;
+  cursor: pointer;
+}
+
+.export-button {
+  width: 100%;
+  padding: 12px;
+  background: #DC2626;
+  border: none;
+  border-radius: 9999px;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 16px;
+}
+
+.export-button:hover {
+  background: #B91C1C;
+  transform: translateY(-1px);
+}
+
+.export-info {
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 8px;
+}
+
+.info-text {
+  font-size: 10px;
+  color: #FECACA;
+  margin: 4px 0;
+  line-height: 1.6;
+}
+
+.info-text strong {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+

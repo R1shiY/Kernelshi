@@ -1,0 +1,81 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(239, 68, 68, 0.5);
+  gap: 20px;
+  height: 40px;
+  z-index: 100;
+}
+
+.toolbar-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 20px;
+  border-right: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.toolbar-section:last-child {
+  border-right: none;
+  margin-left: auto;
+}
+
+.toolbar-button {
+  padding: 6px 20px;
+  background: #DC2626;
+  border: none;
+  border-radius: 9999px;
+  color: #FFFFFF;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+  transition: all 0.15s ease;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  letter-spacing: 0.01em;
+}
+
+.toolbar-button:hover:not(:disabled) {
+  background: #B91C1C;
+}
+
+.toolbar-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  background: rgba(220, 38, 38, 0.5);
+}
+
+.toolbar-button.primary {
+  background: #DC2626;
+  color: #FFFFFF;
+}
+
+.toolbar-button.primary:hover:not(:disabled) {
+  background: #B91C1C;
+}
+
+.toolbar-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.toolbar-title h1 {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0;
+  color: #FFFFFF;
+  letter-spacing: -0.01em;
+}
+
+.project-name {
+  font-size: 11px;
+  color: #FECACA;
+  font-style: italic;
+  font-weight: 400;
+}

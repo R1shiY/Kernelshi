@@ -1,0 +1,151 @@
+.structure-validator {
+  padding: 20px;
+  background: transparent;
+  border-bottom: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.validator-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.validator-header h3 {
+  font-size: 11px;
+  font-weight: 600;
+  margin: 0;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.validator-status {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.validator-status.ok {
+  background: #51cf66;
+  color: #FFFFFF;
+}
+
+.validator-status.error {
+  background: #DC2626;
+  color: #FFFFFF;
+}
+
+.validator-status.warning {
+  background: #ffd93d;
+  color: #000000;
+}
+
+.validator-issues {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 14px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.validator-issue {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.8);
+  border-left: 3px solid;
+  border-radius: 8px;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.validator-issue.error {
+  border-left-color: #F87171;
+}
+
+.validator-issue.warning {
+  border-left-color: #ffd93d;
+}
+
+.issue-icon {
+  font-size: 10px;
+  font-weight: 700;
+  opacity: 0.8;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.05);
+  text-transform: uppercase;
+}
+
+.issue-content {
+  flex: 1;
+}
+
+.issue-type {
+  font-size: 9px;
+  font-weight: 600;
+  color: #FECACA;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+
+.issue-message {
+  font-size: 11px;
+  color: #FFFFFF;
+  line-height: 1.4;
+}
+
+.validator-more {
+  font-size: 10px;
+  color: #FECACA;
+  text-align: center;
+  padding: 6px;
+  font-style: italic;
+}
+
+.validator-fix-btn {
+  width: 100%;
+  padding: 10px;
+  background: #DC2626;
+  border: none;
+  border-radius: 9999px;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.validator-fix-btn:hover {
+  background: #B91C1C;
+  transform: translateY(-1px);
+}
+
+/* Scrollbar */
+.validator-issues::-webkit-scrollbar {
+  width: 6px;
+}
+
+.validator-issues::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+.validator-issues::-webkit-scrollbar-thumb {
+  background: rgba(239, 68, 68, 0.3);
+  border-radius: 3px;
+}
+
+.validator-issues::-webkit-scrollbar-thumb:hover {
+  background: rgba(239, 68, 68, 0.5);
+}

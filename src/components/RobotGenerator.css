@@ -1,0 +1,237 @@
+.robot-generator {
+  padding: 20px;
+  background: transparent;
+  border-bottom: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.generator-header {
+  margin-bottom: 16px;
+}
+
+.generator-header h3 {
+  font-size: 11px;
+  font-weight: 600;
+  margin: 0 0 6px 0;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.generator-subtitle {
+  font-size: 11px;
+  color: #FECACA;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.quick-prompts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.quick-prompt-btn {
+  padding: 6px 16px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 9999px;
+  color: #FFFFFF;
+  font-size: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-weight: 600;
+}
+
+.quick-prompt-btn:hover:not(:disabled) {
+  background: rgba(0, 0, 0, 0.9);
+  border-color: rgba(239, 68, 68, 0.4);
+  color: #FFFFFF;
+}
+
+.quick-prompt-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.generator-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.generator-input {
+  width: 100%;
+  padding: 10px 14px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 8px;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-family: inherit;
+  resize: vertical;
+  min-height: 60px;
+  transition: all 0.15s ease;
+}
+
+.generator-input:focus {
+  outline: none;
+  border-color: #DC2626;
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.generator-input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.generator-button {
+  padding: 10px 24px;
+  background: #DC2626;
+  border: none;
+  border-radius: 9999px;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.generator-button:hover:not(:disabled) {
+  background: #B91C1C;
+  transform: translateY(-1px);
+}
+
+.generator-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  background: rgba(220, 38, 38, 0.5);
+}
+
+.generator-success {
+  margin-top: 12px;
+  padding: 14px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 8px;
+  color: #FFFFFF;
+  font-size: 11px;
+}
+
+.generation-header {
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.generation-header h4 {
+  margin: 0;
+  color: #F87171;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.generation-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.generation-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.generation-section strong {
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.generation-section p {
+  margin: 0;
+  color: #FECACA;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.spec-list {
+  margin: 0;
+  padding-left: 18px;
+  color: #FECACA;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.spec-list li {
+  margin: 2px 0;
+}
+
+.validation-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.validation-pass,
+.validation-warning,
+.validation-fail {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.validation-pass {
+  background: rgba(81, 207, 102, 0.15);
+  color: #51cf66;
+  border: 1px solid rgba(81, 207, 102, 0.3);
+}
+
+.validation-warning {
+  background: rgba(255, 211, 61, 0.15);
+  color: #ffd93d;
+  border: 1px solid rgba(255, 211, 61, 0.3);
+}
+
+.validation-fail {
+  background: rgba(220, 38, 38, 0.15);
+  color: #F87171;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.fix-issues-button {
+  margin-top: 10px;
+  padding: 8px 20px;
+  background: #DC2626;
+  border: none;
+  border-radius: 9999px;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  width: 100%;
+}
+
+.fix-issues-button:hover:not(:disabled) {
+  background: #B91C1C;
+  transform: translateY(-1px);
+}
+
+.fix-issues-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  background: rgba(220, 38, 38, 0.5);
+}
+
